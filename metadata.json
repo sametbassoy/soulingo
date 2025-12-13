@@ -1,0 +1,7 @@
+{
+  "name": "Soulingo",
+  "description": "A minimalist AI-powered language learning application using Gemini API for speech analysis, lessons, and chat.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
